@@ -76,7 +76,7 @@ class GeminiWasteClassifier(
     private fun createModel(modelName: String): GenerativeModel {
         return GenerativeModel(
             modelName = modelName,
-            apiKey = apiKey,
+            apiKey = com.example.project.BuildConfig.GEMINI_API_KEY,
             systemInstruction = content {
                 text(
                     "You are an expert Indian municipal waste segregation consultant " +
